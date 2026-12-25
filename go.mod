@@ -2,4 +2,4 @@ module github.com/go-ruby-puppet-resource-api/go-ruby-puppet-resource-api.github
 
 go 1.27.5
 
-require github.com/go-fleettools/landingkit v0.39.2
+require github.com/go-fleettools/landingkit v0.40.1
